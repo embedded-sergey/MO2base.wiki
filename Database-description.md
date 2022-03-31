@@ -13,7 +13,7 @@ Figure 1 - The structure of typical dictionary tables
 
 The structure of the data table is shown in Figure 2.
 
-![Figure 2 - The structure of data table](https://github.com/embedded-sergey/MO2base/blob/f1eb82bf53a6099ccdf99b6f19421b3d1842944f/Database/Misc/data.png)
+![Figure 2 - The structure of data table](https://github.com/embedded-sergey/MO2base/blob/9866a867229ec73a67f2b47be0ee22fd64c60573/Database/Misc/data.png)
 
 Figure 2 - The structure of data table
 
