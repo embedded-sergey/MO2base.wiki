@@ -6,7 +6,7 @@ The fishresp database device. There are four tables:
 
 The structure of the dictionary tables mmr_method, publications and species is typical and is shown in Figure 1.
 
-![Figure 1 - The structure of typical dictionary tables](https://github.com/embedded-sergey/MO2base/blob/f1eb82bf53a6099ccdf99b6f19421b3d1842944f/Database/Misc/dict.png)
+![Figure 1 - The structure of typical dictionary tables](https://github.com/embedded-sergey/MO2base/blob/9866a867229ec73a67f2b47be0ee22fd64c60573/Database/Misc/dict.png)
 
 Figure 1 - The structure of typical dictionary tables
 
