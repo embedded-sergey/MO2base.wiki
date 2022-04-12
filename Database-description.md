@@ -17,7 +17,7 @@ Figure 1 - The structure of typical dictionary tables
 
 The structure of the measurements table is shown in Figure 2.
 
-![Figure 2 - The structure of measurements table](https://github.com/embedded-sergey/MO2base/blob/9866a867229ec73a67f2b47be0ee22fd64c60573/Database/Misc/data.png)
+![Figure 2 - The structure of measurements table](https://github.com/embedded-sergey/MO2base/blob/00d76034b3f531af5a54bdb9a89f87737f9f2771/Database/Misc/data.png)
 
 Figure 2 - The structure of measurements table
 
